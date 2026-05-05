@@ -9,7 +9,7 @@ export const meta = {
   linkedin: "https://www.linkedin.com/in/pranay-lohar-2230b8249/",
   twitter: "https://x.com/PranayLohar04",
   resume:
-    "https://drive.google.com/file/d/1lwxE-NIyl1CkHCmbAtWuwo03-7O9Ng-R/view?usp=sharing",
+    "https://drive.google.com/file/d/1hez5PwC4AilPT7bBtaAPPkUDpshJ9n1t/view?usp=drive_link",
 };
 
 export const stats = [
